@@ -1,0 +1,49 @@
+2026-08-18 21:11:24,382 - ÂÍÈÌÀÍÈÅ: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-08-18 21:11:24,383 - ÂÍÈÌÀÍÈÅ: [33mPress CTRL+C to quit[0m
+2026-08-18 21:11:24,386 - ÂÍÈÌÀÍÈÅ:  * Restarting with stat
+2026-08-18 21:11:24,806 - ÂÍÈÌÀÍÈÅ:  * Debugger is active!
+2026-08-18 21:11:24,809 - ÂÍÈÌÀÍÈÅ:  * Debugger PIN: 125-910-113
+2026-08-18 21:11:47,741 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:11:47] "GET / HTTP/1.1" 200 -
+2026-08-18 21:12:56,556 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:12:56] "GET / HTTP/1.1" 200 -
+2026-08-18 21:14:28,297 - ÂÍÈÌÀÍÈÅ: Ïîïûòêà èíúåêöèè ÷åğåç êîëîíêó: id;DROP TABLE users
+2026-08-18 21:14:28,335 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:14:28] "GET /sort?column=id;DROP+TABLE+users HTTP/1.1" 200 -
+2026-08-18 21:14:32,360 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:14:32] "GET / HTTP/1.1" 200 -
+2026-08-18 21:14:55,959 - ÂÍÈÌÀÍÈÅ: Ïîïûòêà èíúåêöèè ÷åğåç êîëîíêó: id;DROP TABLE users
+2026-08-18 21:14:55,961 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:14:55] "GET /sort?column=id;DROP+TABLE+users HTTP/1.1" 200 -
+2026-08-18 21:16:03,873 - ÂÍÈÌÀÍÈÅ: Ïîïûòêà èíúåêöèè ÷åğåç êîëîíêó: id;DROP TABLE users
+2026-08-18 21:16:03,874 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:16:03] "GET /sort?column=id;DROP+TABLE+users HTTP/1.1" 200 -
+2026-08-18 21:16:07,530 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:16:07] "GET / HTTP/1.1" 200 -
+2026-08-18 21:31:59,739 - ÂÍÈÌÀÍÈÅ:  * Detected change in 'C:\\Users\\ased\\Desktop\\query-lab\\database.py', reloading
+2026-08-18 21:31:59,809 - ÂÍÈÌÀÍÈÅ:  * Restarting with stat
+2026-08-18 21:32:00,220 - ÂÍÈÌÀÍÈÅ:  * Debugger is active!
+2026-08-18 21:32:00,222 - ÂÍÈÌÀÍÈÅ:  * Debugger PIN: 125-910-113
+2026-08-18 21:37:48,437 - ÂÍÈÌÀÍÈÅ: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-08-18 21:37:48,437 - ÂÍÈÌÀÍÈÅ: [33mPress CTRL+C to quit[0m
+2026-08-18 21:37:48,439 - ÂÍÈÌÀÍÈÅ:  * Restarting with stat
+2026-08-18 21:37:48,702 - ÂÍÈÌÀÍÈÅ:  * Debugger is active!
+2026-08-18 21:37:48,704 - ÂÍÈÌÀÍÈÅ:  * Debugger PIN: 125-910-113
+2026-08-18 21:38:14,750 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:38:14] "GET / HTTP/1.1" 200 -
+2026-08-18 21:38:52,880 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:38:52] "[35m[1mGET /vuln?id=1](http://127.0.0.1:5000/vuln?id=1 HTTP/1.1[0m" 500 -
+2026-08-18 21:38:53,034 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:38:53] "GET /vuln?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-08-18 21:38:53,063 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:38:53] "GET /vuln?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-08-18 21:38:53,136 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:38:53] "GET /vuln?__debugger__=yes&cmd=resource&f=console.png&s=1GElAYbJAiLUkXUbLXcg HTTP/1.1" 200 -
+2026-08-18 21:38:53,184 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:38:53] "GET /vuln?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-08-18 21:41:21,327 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:41:21] "[35m[1mGET /vuln?id=1](http://127.0.0.1:5000/vuln?id=1 HTTP/1.1[0m" 500 -
+2026-08-18 21:41:21,377 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:41:21] "[36mGET /vuln?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-08-18 21:41:21,380 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:41:21] "[36mGET /vuln?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-08-18 21:41:21,419 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:41:21] "[36mGET /vuln?__debugger__=yes&cmd=resource&f=console.png&s=1GElAYbJAiLUkXUbLXcg HTTP/1.1[0m" 304 -
+2026-08-18 21:43:37,873 - ÂÍÈÌÀÍÈÅ:  * Detected change in 'C:\\Users\\ased\\Desktop\\query-lab\\app.py', reloading
+2026-08-18 21:43:37,938 - ÂÍÈÌÀÍÈÅ:  * Restarting with stat
+2026-08-18 21:43:38,779 - ÂÍÈÌÀÍÈÅ:  * Debugger is active!
+2026-08-18 21:43:38,781 - ÂÍÈÌÀÍÈÅ:  * Debugger PIN: 125-910-113
+2026-08-18 21:44:06,608 - ÂÍÈÌÀÍÈÅ: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-08-18 21:44:06,608 - ÂÍÈÌÀÍÈÅ: [33mPress CTRL+C to quit[0m
+2026-08-18 21:44:06,609 - ÂÍÈÌÀÍÈÅ:  * Restarting with stat
+2026-08-18 21:44:06,916 - ÂÍÈÌÀÍÈÅ:  * Debugger is active!
+2026-08-18 21:44:06,918 - ÂÍÈÌÀÍÈÅ:  * Debugger PIN: 125-910-113
+2026-08-18 21:44:19,981 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:44:19] "GET /vuln?id=1](http://127.0.0.1:5000/vuln?id=1 HTTP/1.1" 200 -
+2026-08-18 21:45:13,978 - ÂÍÈÌÀÍÈÅ: Îáíàğóæåí îïàñíûé ïåéëîàä: 1](http://127.0.0.1:5000/vuln?id=1) UNION SELECT
+2026-08-18 21:45:13,979 - ÂÍÈÌÀÍÈÅ: 127.0.0.1 - - [18/Aug/2026 21:45:13] "[31m[1mGET /vuln?id=1](http://127.0.0.1:5000/vuln?id=1)%20UNION%20SELECT HTTP/1.1[0m" 403 -
